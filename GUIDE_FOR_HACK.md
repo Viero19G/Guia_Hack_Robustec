@@ -6,35 +6,36 @@
 ## 06:30 – LEVANTAMENTO DE DADOS (45 min)
 
 ### Objetivo da Etapa
-Coletar informações qualitativas e quantitativas sobre o cliente Robustec, seus problemas atuais com assistência técnica e pontos de dor. Essa etapa fornece a base factual para que os grupos desenvolvam soluções fundamentadas, não baseadas em suposições.
+Coletar informações qualitativas e quantitativas sobre o desafio. Essa etapa deve fornece a base de fatos para que os grupos desenvolvam soluções fundamentadas, não baseadas em suposições.
 
-### Passo a Passo Detalhado
+### Passo a Passo
 
 1. **Apresentação inicial (2 min)**
-   - Explique ao grupo: "Vocês têm 45 minutos para entender profundamente quem é o cliente Robustec, quais são seus problemas reais com assistência técnica e o que o frustra."
+   - Explique ao grupo: "Vocês têm 45 minutos para entender profundamente quem é o cliente Robustec (interno ou externo), quais são seus problemas reais e o que o frustra."
    - Deixe claro que a qualidade da pesquisa define a qualidade da solução.
 
-2. **Estruturação da coleta (3 min)**
+2. **Estruturação da coleta (3 min) [SUGESTÃO]**
    - Organize o grupo em duplas ou trios se necessário.
-   - Defina responsabilidades: quem pesquisa online, quem organiza informações, quem sistematiza dados.
+   - Grupo: QUais dados são importantes? O que deve ser apurado?
+   - Defina responsabilidades: quem pesquisa online, quem faz entrevistas (se possuirem o contato de alguém podem acionar com o whatsApp), quem organiza informações. 
 
 3. **Guias de pesquisa prática**
-   - **Pesquisa online**: Google, LinkedIn, reviews (Google Maps, Trustpilot), redes sociais da Robustec
-   - **Entrevistas diretas**: Se pessoas-chave (Leonidas, Luan, TI Marketing) estiverem disponíveis, facilite contato rápido
+   - **Pesquisa online**: Como outras empresas parecidas com a Robustec tratam o tema?
+   - **Entrevistas diretas**: Contato rápido com pessoas-chave, possibilidade de contato via WhatsApp com outras boas fontes de informação. (Engenharia talvez???)
    - **Observação direta**: Se houver acesso, visitei repositórios de reclamações ou tickets de suporte
-   - **Documentos internos**: Peça acesso a feedbacks de clientes, pesquisas anteriores ou relatórios
+   - **Documentos internos**: Investigar o conteúdo mantido internamente pela empresa, o que existe hoje e o que falta? Procedimentos, feedbacks, relatórios de resultados...
 
 4. **Sistematização (10 min antes do fim)**
    - Peça ao grupo que organize os dados em categorias: Problemas, Frequência, Impacto, Stakeholders afetados
-   - Use um quadro/flip chart ou documento compartilhado visível
+   - Use um quadro/flip chart ou documento compartilhado visível, google sheets, Cartolina, papel caneta ...
 
-### Perguntas que os Mentores Devem Fazer
+### Sugestão de perguntas que os Mentores Devem Fazer
 
 - "Quem é exatamente o cliente final que vocês estão tentando entender?"
 - "Qual é o problema número 1 que apareceu em mais de uma fonte de informação?"
 - "Como esse problema impacta o negócio ou a vida do cliente? Qual é o custo real?"
 - "Vocês encontraram dados que contradizem o que achavam no início?"
-- "Se pudessem fazer UMA pergunta direta a um cliente da Robustec, qual seria?"
+- "Se pudessem fazer UMA pergunta direta a um cliente, qual seria?"
 - "Qual informação falta para tomar uma decisão melhor?"
 
 ### Alertas e Erros Comuns
@@ -50,11 +51,17 @@ Coletar informações qualitativas e quantitativas sobre o cliente Robustec, seu
 - "Clientes reclamam que o técnico demora 24h para responder (encontramos 7 comentários no Google)"
 - "Isso causa perda de produção e frustração" 
 - "O técnico atual atende via WhatsApp e email misturado"
+- "O tecnico atual não possui suporte interno adequado"
+- "O técnico atual não vê clareza nos procedimentos de seu setor"
+- "O técnico atual se destaca por ter domínio de todas as suas atividades, mas sem ele o setor fica improdutivo"
 
 **Não é estruturado assim:**
 - "Os clientes reclamam de tudo"
 - "A assistência é ruim"
 - "Precisamos melhorar"
+- "O time interno é preguiçoso"
+- "Aquele setor é um caos"
+- "O técnico é o Brabo, manja muito, sabe de tudo"
 
 ### Checklist Final
 
@@ -74,17 +81,17 @@ Criar uma representação visual e emocional do cliente, indo além de problemas
 ### Passo a Passo Detalhado
 
 1. **Explicação rápida da ferramenta (3 min)**
-   - Mostre um exemplo de Mapa da Empatia preenchido.
-   - Explique as 6 áreas: O que vê, O que ouve, O que pensa, O que sente, Dores, Ganhos.
+   - Mostrar um exemplo de Mapa da Empatia preenchido.
+   - Explicar as 6 áreas: O que vê, O que ouve, O que pensa, O que sente, Dores, Ganhos.
    - Deixe claro: "Isso não é para decorar, é para ENTENDER o cliente."
 
 2. **Preparação física (2 min)**
-   - Forneça um template (papel grande A3 ou digital compartilhado).
-   - Organize marcadores/post-its para que todos possam escrever.
-   - Coloque uma foto ou desenho do cliente no centro (humanizar).
+   - Template (papel grande A3 ou digital compartilhado).
+   - Organizar marcadores/post-its para que todos possam escrever.
+   - Foto ou desenho do cliente no centro? (humanizar). 
 
 3. **Preenchimento colaborativo (20 min)**
-   - **O que o cliente VÊ?** "Quantas vezes a assistência falha por mês? Qual é o estado dos equipamentos?"
+   - **O que o cliente VÊ?** "Quantas vezes a assistência falha por mês(Processo, resposta, suporte, etc)? "
    - **O que o cliente OUVE?** "Seus colegas reclamam de quê? Qual feedback dos supervisores?"
    - **O que o cliente PENSA?** "Qual é sua maior preocupação? O que o tira do sono?"
    - **O que o cliente SENTE?** "Frustrado? Esperançoso? Inseguro?"
@@ -92,10 +99,10 @@ Criar uma representação visual e emocional do cliente, indo além de problemas
    - **Ganhos:** "Qual seria a solução ideal? Como ele se sentiria depois?"
 
 4. **Validação cruzada (3 min)**
-   - Peça que o grupo releia o mapa e confirme: "Isso reflete realmente o que descobrimos?"
+   - Pedir que o grupo releia o mapa e confirme: "Isso reflete realmente o que descobrimos?"
    - Ajuste se necessário com base nos dados coletados.
 
-### Perguntas que os Mentores Devem Fazer
+### Sugestão de perguntas que os Mentores Devem Fazer
 
 - "De onde vocês tiraram essa informação? É fato ou suposição?"
 - "Como vocês se sentiriam se estivessem no lugar desse cliente?"
@@ -106,20 +113,29 @@ Criar uma representação visual e emocional do cliente, indo além de problemas
 
 ### Alertas e Erros Comuns
 
- **Mapa genérico demais**: Se disser "O cliente quer qualidade", questione o que significa qualidade exatamente.
- **Misturar múltiplos personas**: Defina claramente se é gerente, técnico ou diretor.
+ **Mapa genérico demais**: Se disser "O cliente quer qualidade", questione o que significa qualidade exatamente....
+ **Misturar múltiplos personas**: Defina claramente se é gerente, técnico ou diretor....
  **Ganhos irrealistas**: "Resolver em 1 minuto" talvez seja impossível. Qual é realista?
  **Falta de conexão com dados**: Cada item deve ter origem nos dados coletados na etapa anterior.
 
 ### Exemplos Práticos
 
 **Mapa bem feito:**
+[EXEMPLO:1]
 - Vê: "Terceiro chamado de técnico esta semana sem resposta"
 - Ouve: "Gerente pressionando para resolver problema"
 - Pensa: "Essa empresa não está nem aí para a minha produção"
 - Sente: Frustrado, desconfiado
 - Dor: "Perdi 4 horas de produção por causa disso"
 - Ganho: "Queria resposta em menos de 2 horas e um técnico que resolvesse na primeira visita"
+
+[EXEMPLO:2]
+- Vê: "Sempre que preciso de ajuda da produção o setor B demora para atender"
+- Ouve: "Cliente com problema pressionando por uma solução"
+- Pensa: "Esse emprego não vale a pena"
+- Sente: Frustrado
+- Dor: "Estou aqui segurando o rojão com o cliente e quem deveria ser minha base de apoio não está nem aí"
+- Ganho: "Queria feedback rápido sobre ter como solucionar o problema ou não e reports sobre como as coisas estão andando"
 
 **Mapa genérico (evitar):**
 - Vê: "Problemas de assistência"
@@ -144,8 +160,8 @@ Testar se a solução que o grupo formulou realmente resolve o problema identifi
 ### Passo a Passo Detalhado
 
 1. **Preparação (2 min)**
-   - Peça ao grupo que estruture a ideia em 2 minutos: Problema, Solução, Por que funciona?
-   - Deixe escrito em um local visível (quadro, papel A4).
+   - Pedir ao grupo que estruture a ideia em 2 minutos: Problema, Solução, Por que funciona?
+   - Deixem escrito em um local visível (quadro, papel A4).
 
 2. **Primeira validação: Aderência ao Desafio (5 min)**
    - Questione: "Como exatamente isso AUMENTA o valor percebido pelo cliente?"
@@ -159,22 +175,24 @@ Testar se a solução que o grupo formulou realmente resolve o problema identifi
    - **Recursos**: "Vocês têm acesso a tudo que precisam?"
 
 4. **Terceira validação: Competição com Soluções Existentes (8 min)**
+   - "Já existe algo que possa ser utilizado para isso"
    - "Por que essa solução é melhor que o que já existe?"
-   - "Vocês conhecem concorrentes ou alternativas?"
+   - "Vocês conhecem alternativas?"
    - "O que vocês fariam diferente?"
+   - "Se fosse você, como faria?"
 
 5. **Quarta validação: Risco e Limitações (10 min)**
    - "Qual é o risco dessa solução falhar?"
    - "O que poderia dar errado?"
    - "Qual é a limitação mais importante?"
-   - Peça que o grupo reconheça limitações abertamente.
+   - Peça que o grupo reconheça limitações abertamente. Reconhecer, recalcular e reajustar rota.
 
 6. **Decisão: Seguir ou Reformular (5 min)**
    - Se viável → "Vamos para prototipagem com essa solução"
    - Se necessita ajustes → "Façam essas 2-3 mudanças e validem de novo em 10 min"
    - Se inviável → "Vamos voltar aos problemas e pensar em uma alternativa diferente"
 
-### Perguntas que os Mentores Devem Fazer
+### Sugestão de Perguntas que os Mentores Devem Fazer
 
 **Aderência:**
 - "De qual dor do cliente vocês estão falando especificamente?"
@@ -210,7 +228,7 @@ Testar se a solução que o grupo formulou realmente resolve o problema identifi
 - Solução: "Criar um painel WhatsApp que envia atualização automática a cada 30 min"
 - Por que funciona: "Cliente vê que não foi esquecido e sente controle"
 - Viável: "Usa bot simples, dados já existem no sistema"
-- Diferencial: "Robustec será a primeira da região a fazer isso"
+- Diferencial: "Já existe tecnologia que atende essa demanda então basta implementar"
 
 **Ideia problemática:**
 - Problema: "Assistência é ruim"
@@ -228,7 +246,7 @@ Testar se a solução que o grupo formulou realmente resolve o problema identifi
 
 ---
 
-## 09:00 – PROTOTIPAGEM (1h) + ELABORAÇÃO DO PITCH
+## 09:00 – PROTOTIPAGEM (1h) + ELABORAÇÃO DO PITCH (REFORMULAÇÃO EM CASO DE INVALIDAÇÃO DA IDEIA)
 
 ### Objetivo da Etapa
 Tornar a solução tangível e visual, criando algo que a banca consiga ver e entender em 5 minutos. O protótipo não precisa ser perfeito, precisa comunicar a ideia. O pitch venderá a solução.
@@ -238,8 +256,8 @@ Tornar a solução tangível e visual, criando algo que a banca consiga ver e en
 **PROTOTIPAGEM (45 min)**
 
 1. **Definição do tipo de protótipo (3 min)**
-   Ajude o grupo a escolher o melhor formato para sua ideia:
-   - **Mockup visual** (desenho, wireframe): Aplicativo, interface, página
+   Ajudar o grupo a escolher o melhor formato para sua ideia:
+   - **Mockup visual** (desenho, wireframe): Aplicativo, interface, página, PowerPoint
    - **Protótipo interativo** (Figma, papel clickável): Fluxo de uso real
    - **Vídeo/Storyboard**: Cenário de uso, jornada do cliente
    - **Modelo físico** (papelão, impressão): Produto tangível
@@ -274,17 +292,15 @@ Tornar a solução tangível e visual, criando algo que a banca consiga ver e en
    - **Encerramento** (15 seg): "Por que vocês conseguem fazer isso?"
 
 2. **Escrita do Pitch (10 min)**
-   - Grupo escreve o pitch em papel ou slides (PPT já está sendo preparado)
+   - Grupo escreve o pitch em papel ou slides (PPT já deve estar sendo preparado)
    - Precisa ser conversacional, não formal
    - Máximo 5 minutos de apresentação (calcule: 100 palavras = 1 min)
    - Deixe claro WHO, WHAT, WHY, SO WHAT, NOW WHAT
+   QUEM, O QUÊ, POR QUÊ, E DAÍ, E AGORA?
 
-3. **Ensaio (3 min)**
-   - Pelo menos 1 pessoa faz o pitch para o mentor
-   - Ajuste tom, clareza, tempo
-   - Deixe pronto para apresentação
+3. **Ensaio**
 
-### Perguntas que os Mentores Devem Fazer
+### Sugestão de Perguntas que os Mentores Devem Fazer
 
 **Durante Prototipagem:**
 - "Se eu fosse o cliente, entenderia rapidamente o que é isso?"
@@ -367,20 +383,11 @@ Comunicar a solução à banca de avaliadores de forma clara, persuasiva e dentr
    - Deixa o grupo terminar naturalmente
    - Não interrompe
 
-2. **Banca faz perguntas (5-10 min)**
-   - Mentor FICA PERTO do grupo para apoio se houver dúvida
-   - Se banca questiona sobre dados, mentor pode ajudar
-   - Se grupo não souber responder, tudo bem: "Ótima pergunta, vamos pesquisar"
-
-3. **Transição para próximo grupo (30 seg)**
-   - Mentor organiza rápido
-   - Protótipos são guardados ou trocados
-   - Próximo grupo entra sem atraso
 
 **APÓS APRESENTAÇÃO (cada grupo)**
 
 - [ ] Grupo apresentou dentro de 5 min?
-- [ ] Respondeu às 5 perguntas da banca?
+- [ ] Respondeu às perguntas da banca?
 - [ ] Deixou claro o valor percebido?
 - [ ] Saiu com cabeça erguida (independente da avaliação)?
 
@@ -418,8 +425,8 @@ Comunicar a solução à banca de avaliadores de forma clara, persuasiva e dentr
 
 ### Checklist Final
 
-- [ ] Ordem de apresentação confirmada?
-- [ ] Todos os slides estão no PPT (Pati/Igor)?
+
+- [ ] Todos os slides estão no PPT?
 - [ ] Protótipos estão organizados?
 - [ ] Mentor sabe os tempos (5 min apresentação, 5 min perguntas)?
 - [ ] Cada grupo fez último ensaio?
