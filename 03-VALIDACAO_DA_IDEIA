@@ -1,0 +1,91 @@
+## 08:15 – VALIDAÇÃO DA IDEIA (45 min)
+
+### Objetivo da Etapa
+Testar se a solução que o grupo formulou realmente resolve o problema identificado, é viável tecnicamente e tem valor real para o cliente. Mentores devem questionar duramente sem ser destrutivos, com o objetivo de fortalecer a ideia ou indicar quando ela precisa ser reformulada.
+
+### Passo a Passo Detalhado
+
+1. **Preparação (2 min)**
+   - Pedir ao grupo que estruture a ideia em 2 minutos: Problema, Solução, Por que funciona?
+   - Deixem escrito em um local visível (quadro, papel A4).
+
+2. **Primeira validação: Aderência ao Desafio (5 min)**
+   - Questione: "Como exatamente isso AUMENTA o valor percebido pelo cliente?"
+   - Não é apenas "melhorar assistência", mas "fazer o cliente SENTIR que a assistência vale mais".
+   - Peça um exemplo concreto de como o cliente notará essa diferença.
+
+3. **Segunda validação: Viabilidade (10 min)**
+   - **Técnica**: "Com as ferramentas e conhecimento de vocês, é possível fazer em 1 hora?"
+   - **Custo**: "Quanto custaria implementar? É viável para Robustec?"
+   - **Tempo de implementação**: "Quanto tempo levaria para estar pronto?"
+   - **Recursos**: "Vocês têm acesso a tudo que precisam?"
+
+4. **Terceira validação: Competição com Soluções Existentes (8 min)**
+   - "Já existe algo que possa ser utilizado para isso"
+   - "Por que essa solução é melhor que o que já existe?"
+   - "Vocês conhecem alternativas?"
+   - "O que vocês fariam diferente?"
+   - "Se fosse você, como faria?"
+
+5. **Quarta validação: Risco e Limitações (10 min)**
+   - "Qual é o risco dessa solução falhar?"
+   - "O que poderia dar errado?"
+   - "Qual é a limitação mais importante?"
+   - Peça que o grupo reconheça limitações abertamente. Reconhecer, recalcular e reajustar rota.
+
+6. **Decisão: Seguir ou Reformular (5 min)**
+   - Se viável → "Vamos para prototipagem com essa solução"
+   - Se necessita ajustes → "Façam essas 2-3 mudanças e validem de novo em 10 min"
+   - Se inviável → "Vamos voltar aos problemas e pensar em uma alternativa diferente"
+
+### Sugestão de Perguntas que os Mentores Devem Fazer
+
+**Aderência:**
+- "De qual dor do cliente vocês estão falando especificamente?"
+- "Como o cliente vai perceber que o valor aumentou?"
+- "Se o cliente pudesse escolher entre essa solução e não fazer nada, qual escolheria?"
+
+**Viabilidade:**
+- "Vocês já fizeram algo parecido antes?"
+- "Qual é o maior obstáculo técnico?"
+- "Se vocês tivessem que fazer isso agora, o que não sairiam fazendo?"
+
+**Diferencial:**
+- "Por que o cliente escolheria vocês e não [concorrente]?"
+- "Qual é o insight que ninguém mais teve?"
+
+**Risco:**
+- "Se isso falhar, qual é o pior cenário?"
+- "Como vocês mitigariam esse risco?"
+- "O que vocês NÃO sabem que precisam saber?"
+
+### Alertas e Erros Comuns
+
+ **Solução muito genérica**: "Vamos melhorar a comunicação" → Questione o específico.
+ **Falta de conexão com dados**: Se não vem da pesquisa inicial, questione.
+ **Otimismo ingênuo**: "Vai funcionar porque sim" → Peça evidências.
+ **Scope muito grande**: "Vamos redesenhar todo o processo de suporte" → Reduza o escopo.
+ **Mentores matando ideias**: A intenção é validar, não desanimar. Seja construtivo.
+
+### Exemplos Práticos
+
+**Ideia viável:**
+- Problema: "Clientes não conseguem acompanhar o status do chamado"
+- Solução: "Criar um painel WhatsApp que envia atualização automática a cada 30 min"
+- Por que funciona: "Cliente vê que não foi esquecido e sente controle"
+- Viável: "Usa bot simples, dados já existem no sistema"
+- Diferencial: "Já existe tecnologia que atende essa demanda então basta implementar"
+
+**Ideia problemática:**
+- Problema: "Assistência é ruim"
+- Solução: "Contratar mais técnicos"
+- Por que não funciona: "Caro, fora do escopo de um hackathon, não toca em valor percebido"
+
+### Checklist Final
+
+- [ ] A solução resolve o problema específico identificado?
+- [ ] O aumento de valor percebido é claro e mensurável?
+- [ ] É viável técnica e financeiramente em 1 hora?
+- [ ] O grupo reconhece limitações e riscos?
+- [ ] Existe diferencial competitivo?
+- [ ] Grupo está pronto para prototipagem OU precisa reformular?

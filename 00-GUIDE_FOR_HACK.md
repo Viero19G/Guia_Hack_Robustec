@@ -363,7 +363,7 @@ Comunicar a solução à banca de avaliadores de forma clara, persuasiva e dentr
    - Confirme ordem de apresentação
    - Cumpra horários rigorosamente
    - Apenas 1-2 pessoas apresentam (não todos)
-   - Slides já estão prontos (PPT com Pati e Igor)
+   - Slides já estão prontos (PPT)
    - Protótipo fica na mesa ou levado para banca?
 
 2. **Verificação técnica (2 min)**
